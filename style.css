@@ -1,0 +1,198 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #FDF5E2;
+  color: #541B14;
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+button {
+  background: #D4A13B;
+  color: #FFFDF9;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+button:hover {
+  background: #B88628;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+input, select {
+  width: 100%;
+  padding: 11px;
+  margin: 10px 0;
+  border: 1px solid #D4A13B;
+  background: #FFFDF9;
+  color: #541B14;
+  border-radius: 8px;
+  outline: none;
+}
+
+input:focus, select:focus {
+  border-color: #541B14;
+  box-shadow: 0 0 0 2px rgba(212, 161, 59, 0.25);
+}
+
+.hidden {
+  display: none;
+}
+
+/* Logos */
+.logo-nome {
+  max-width: 210px;
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto 8px;
+}
+
+.logo-sol {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  display: block;
+}
+
+.caixa .logo-sol {
+  width: 80px;
+  height: 88px;
+  margin: 0 auto 10px;
+}
+
+.marca-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+
+
+/* Cadastro */
+.tela {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+
+.caixa {
+  background: #FFFDF9;
+  padding: 30px;
+  width: 340px;
+  border-radius: 15px;
+  text-align: center;
+  border: 1px solid rgba(212, 161, 59, 0.35);
+  box-shadow: 0 10px 25px rgba(84, 27, 20, 0.08);
+}
+
+.caixa button {
+  width: 100%;
+  margin-top: 6px;
+}
+
+/* Cabeçalho */
+header {
+  background: #FDF5E2;
+  padding: 15px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(212, 161, 59, 0.3);
+}
+
+/* Menu */
+nav {
+  background: #ffffff;
+  padding: 12px 5%;
+  border-bottom: 1px solid rgba(84, 27, 20, 0.08);
+}
+
+nav button {
+  margin: 4px;
+}
+
+/* Conteúdo */
+main {
+  max-width: 850px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+section {
+  background: #FFFDF9;
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(212, 161, 59, 0.3);
+  box-shadow: 0 6px 18px rgba(84, 27, 20, 0.05);
+}
+
+/* Itens e trocas */
+.item, .troca, .perfil {
+  border: 1px solid rgba(212, 161, 59, 0.45);
+  background: #FDF5E2;
+  padding: 15px;
+  margin: 10px 0;
+  border-radius: 10px;
+}
+
+.item button {
+  margin-top: 10px;
+}
+
+/* Tema escuro */
+body.dark {
+  background: #1E120E;
+  color: #FDF5E2;
+}
+
+body.dark header,
+body.dark section,
+body.dark .caixa {
+  background: #2A1914;
+  color: #FDF5E2;
+  border-color: rgba(212, 161, 59, 0.25);
+}
+
+body.dark nav {
+  background: #362019;
+  border-bottom-color: rgba(212, 161, 59, 0.2);
+}
+
+body.dark input,
+body.dark select {
+  background: #1C110E;
+  color: #FDF5E2;
+  border-color: #8C6720;
+}
+
+body.dark .item,
+body.dark .troca,
+body.dark .perfil {
+  background: #221410;
+  border-color: rgba(212, 161, 59, 0.3);
+}
+
+/* Celular */
+@media (max-width: 600px) {
+  .caixa {
+    width: 90%;
+  }
+
+  header {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+}

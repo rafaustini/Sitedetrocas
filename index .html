@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skipta — Dê um skip no velho</title>
+  <link rel="icon" type="image/png" href="logosol.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="login" class="tela">
+    <div class="caixa">
+     
+      <img src="logonome.jpeg" alt="Skipta - Dê um skip no velho" class="logo-nome">
+
+      <input id="nome" placeholder="Nome">
+      <input id="email" type="email" placeholder="E-mail">
+      <input id="cep" placeholder="CEP" maxlength="9">
+
+      <button id="btnCadastrar">Cadastrar / Entrar</button>
+      <small>O CEP será consultado pela API ViaCEP.</small>
+    </div>
+  </div>
+
+  <div id="site" class="hidden">
+
+    <header>
+      <div class="marca-header">
+        <img src="logosol.png" alt="Sol Skipta" class="logo-sol">
+        
+      </div>
+      <button id="btnTema">Escuro / Claro</button>
+    </header>
+
+    <nav>
+      <button onclick="tela('inicio')">Início</button>
+      <button onclick="tela('itens')">Meus itens</button>
+      <button onclick="tela('trocas')">Trocas</button>
+      <button onclick="tela('perfil')">Meu perfil</button>
+    </nav>
+
+    <main>
+
+      <section id="inicio">
+        <h1>Olá, <span id="user"></span>!</h1>
+        <p>Encontre pessoas para trocar seus produtos.</p>
+
+        <button onclick="tela('itens')">Adicionar item</button>
+
+        <h2>Itens disponíveis</h2>
+        <div id="listaInicio"></div>
+      </section>
+
+      <section id="itens" class="hidden">
+        <h1>Meus itens</h1>
+
+        <input id="item" placeholder="Nome do item">
+
+        <select id="categoria">
+          <option>Alimentos</option>
+          <option>Plantas</option>
+          <option>Animais e criação</option>
+          <option>Objetos</option>
+          <option>Outros</option>
+        </select>
+
+        <input id="descricao" placeholder="O que aceita em troca?">
+
+        <button onclick="addItem()">Adicionar</button>
+
+        <div id="meusItens"></div>
+      </section>
+
+      <section id="trocas" class="hidden">
+        <h1>Minhas propostas</h1>
+        <div id="listaTrocas"></div>
+      </section>
+
+      <section id="perfil" class="hidden">
+        <h1>Meu perfil</h1>
+
+        <div class="perfil">
+          <h2 id="perfilNome"></h2>
+          <p id="perfilEmail"></p>
+          <p id="perfilBairro"></p>
+          <p id="perfilCidade"></p>
+          <p id="perfilEstado"></p>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
